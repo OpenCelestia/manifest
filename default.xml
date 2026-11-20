@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+    <!-- repo init reads this file on branch main.
+         GitHub https://github.com/OpenCelestia is the publication source.
+         The Gitee mirror is https://gitee.com/OpenCelestia. Download that
+         copy with gitee.xml. Do not change this fetch URL to Gitee. -->
+    <remote name="github"
+            fetch="https://github.com/OpenCelestia" />
+
+    <default remote="github"
+             revision="main"
+             sync-j="4" />
+
+    <project name="application" path="application" />
+    <project name="docs" path="docs">
+        <linkfile src="skills/celestia.md" dest="AGENTS.md" />
+    </project>
+    <project name="framework" path="framework" />
+    <project name="hardware" path="hardware" />
+    <project name="project" path="project" />
+    <project name="scripts" path="scripts">
+        <linkfile src="build.sh" dest="build.sh" />
+    </project>
+    <project name="core" path="system/core" />
+    <project name="third_party" path="third_party" />
+
+</manifest>

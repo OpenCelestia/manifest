@@ -29,6 +29,7 @@ repo sync -c -j4
 |------|-------------------|-------|
 | `application/` | [application](https://github.com/OpenCelestia/application) | Application |
 | `docs/` | [docs](https://github.com/OpenCelestia/docs) | Docs |
+| `devstudio/` | [devstudio](https://github.com/OpenCelestia/devstudio) | IDE tools (Skill / MCP / CLI) |
 | `framework/` | [framework](https://github.com/OpenCelestia/framework) | Framework |
 | `hardware/` | [hardware](https://github.com/OpenCelestia/hardware) | HAL |
 | `project/` | [project](https://github.com/OpenCelestia/project) | Product projects |

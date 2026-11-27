@@ -36,12 +36,13 @@ repo sync -c -j4
 
 Read the docs on Gitee: [docs/README.md](https://gitee.com/OpenCelestia/docs/blob/main/README.md). Organization: [OpenCelestia](https://gitee.com/OpenCelestia).
 
-The manifest linkfiles create `build.sh` and `AGENTS.md` at the workspace root.
+The manifest linkfile creates `build.sh` at the workspace root. `AGENTS.md` is written by DevStudio / `./build.sh --product-name …` for the product (see `devstudio/`).
 
 | Path | GitHub repository | Layer |
 |------|-------------------|-------|
 | `application/` | [application](https://github.com/OpenCelestia/application) | Application |
 | `docs/` | [docs](https://github.com/OpenCelestia/docs) | Docs |
+| `devstudio/` | [devstudio](https://github.com/OpenCelestia/devstudio) | IDE tools (Skill / MCP / CLI) |
 | `framework/` | [framework](https://github.com/OpenCelestia/framework) | Framework |
 | `hardware/` | [hardware](https://github.com/OpenCelestia/hardware) | HAL |
 | `project/` | [project](https://github.com/OpenCelestia/project) | Product projects |

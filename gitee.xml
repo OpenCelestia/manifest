@@ -12,9 +12,9 @@
              sync-j="4" />
 
     <project name="application" path="application" />
-    <project name="docs" path="docs">
-        <linkfile src="skills/celestia.md" dest="AGENTS.md" />
-    </project>
+    <project name="docs" path="docs" />
+    <project name="devstudio" path="devstudio" />
+    <!-- AGENTS.md is written by devstudio / ./build.sh, not a manifest linkfile. -->
     <project name="framework" path="framework" />
     <project name="hardware" path="hardware" />
     <project name="project" path="project" />

@@ -36,12 +36,13 @@ repo sync -c -j4
 
 文档在 Gitee 上直接打开：[docs/README.md](https://gitee.com/OpenCelestia/docs/blob/main/README.md)。仓库页：[OpenCelestia](https://gitee.com/OpenCelestia)。
 
-同步完成后，manifest 的 linkfile 会在根目录生成 `build.sh` 和 `AGENTS.md`。
+同步完成后，manifest 的 linkfile 会在根目录生成 `build.sh`。`AGENTS.md` 由 DevStudio / `./build.sh --product-name …` 按产品写入（见 `devstudio/`）。
 
 | 目录 | GitHub 仓库 | 分层 |
 |------|-------------|------|
 | `application/` | [application](https://github.com/OpenCelestia/application) | 应用层 |
 | `docs/` | [docs](https://github.com/OpenCelestia/docs) | 文档 |
+| `devstudio/` | [devstudio](https://github.com/OpenCelestia/devstudio) | IDE 工具层（Skill / MCP / CLI） |
 | `framework/` | [framework](https://github.com/OpenCelestia/framework) | 框架层 |
 | `hardware/` | [hardware](https://github.com/OpenCelestia/hardware) | HAL |
 | `project/` | [project](https://github.com/OpenCelestia/project) | 产品工程 |
